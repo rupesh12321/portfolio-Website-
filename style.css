@@ -1,0 +1,117 @@
+/* ================= GLOBAL ================= */
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ================= NAVBAR ================= */
+.navbar {
+  background: #0f172a !important;  /* dark navy */
+}
+
+.navbar-brand {
+  font-weight: bold;
+  font-family: 'Brush Script MT', cursive;  
+  color: rgb(14, 228, 14) !important;  /* green cursive text */
+  font-size: 1.8rem;
+}
+
+.navbar-nav .nav-link {
+  color: #ddd !important;
+  transition: 0.3s;
+}
+
+.navbar-nav .nav-link:hover {
+  color: #fff !important;
+}
+
+/* ================= HERO SECTION ================= */
+.hero {
+  background: linear-gradient(to right, #6a11cb, #2575fc);
+  color: #fff;
+  padding: 100px 20px;
+  text-align: center;
+}
+
+/* ================= CARDS (Projects, etc.) ================= */
+.card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+/* Project Card Hover Effect */
+.project-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.project-card:hover {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+.project-card img {
+  transition: transform 0.3s ease;
+}
+.project-card:hover img {
+  transform: scale(1.05);
+}
+
+/* ================= FOOTER ================= */
+footer {
+  background: #0f172a;
+  color: #fff;
+  font-size: 14px;
+}
+
+
+/* ================= SKILL CIRCLES ================= */
+.outer {
+  height: 120px;
+  width: 120px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: conic-gradient(var(--clr) 0deg, #ddd 0deg);
+  margin: auto;
+  transition: 0.3s;
+}
+
+.inner {
+  height: 90px;
+  width: 90px;
+  border-radius: 50%;
+  background: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.percent {
+  font-weight: bold;
+  font-size: 18px;
+}
+
+/* ================= INDIVIDUAL SKILL COLORS ================= */
+#java       { --clr: #007bff; }   /* Blue */
+#sql        { --clr: #ff5733; }   /* Orange */
+#springboot { --clr: #28a745; }   /* Green */
+#html       { --clr: #e34c26; }   /* Red */
+#css        { --clr: #264de4; }   /* Blue */
+#javascript { --clr: #f7df1e; }   /* Yellow */
+#github     { --clr: #000000; }   /* Black */
+#angular    { --clr: #dd0031; }   /* Dark Red */
+
+
+
+
+@media (prefers-color-scheme: dark) {
+    body { background: #1d0620fa; color: white; } 
+}
+
+
+
